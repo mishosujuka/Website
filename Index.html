@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="bg">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Kaloyan Pavlov | Software Engineer</title>
+  <meta name="description" content="Software Engineer portfolio website" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header class="header" id="top">
+    <nav class="nav container">
+      <a class="brand" href="#top">JD<span>.</span></a>
+
+      <button class="icon-btn" id="themeToggle" aria-label="Toggle theme" title="Dark/Light">
+        🌙
+      </button>
+
+      <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+        ☰
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a class="nav-link" href="#about">About</a></li>
+        <li><a class="nav-link" href="#skills">Skills</a></li>
+        <li><a class="nav-link" href="#projects">Projects</a></li>
+        <li><a class="nav-link" href="#contact">Contact</a></li>
+        <li>
+          <a class="btn btn-small" href="#" id="resumeBtn">Resume</a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero container">
+      <div class="hero-text">
+        <p class="badge">Software Engineer</p>
+        <h1>Hi, I'm <span class="accent">Kaloyan Pavlov</span>.</h1>
+        <p class="lead">
+          I build clean, fast web apps and backends. Focused on JavaScript, APIs, and pragmatic engineering.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn" href="#projects">View Projects</a>
+          <a class="btn btn-ghost" href="#contact">Hire Me</a>
+        </div>
+
+        <div class="socials">
+          <a href="#" aria-label="GitHub">GitHub</a>
+          <a href="#" aria-label="LinkedIn">LinkedIn</a>
+          <a href="#" aria-label="Email">Email</a>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <div class="avatar" aria-hidden="true">JD</div>
+        <div class="hero-card-info">
+          <p><strong>Location:</strong> Sofia, BG</p>
+          <p><strong>Open to:</strong> Remote / Hybrid</p>
+          <p><strong>Stack:</strong> JS • TS • Node • React</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section container" id="about">
+      <h2 class="section-title">About</h2>
+      <p class="section-subtitle">
+        tell me about you...
+      </p>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3>What I do</h3>
+          <p>
+            Full-stack development, REST APIs, UI engineering, performance improvements and clean architecture.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Highlights</h3>
+          <ul class="list">
+            <li>✅ Built & shipped production web apps</li>
+            <li>✅ Strong focus on UX + performance</li>
+            <li>✅ Clean code, tests, and documentation</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section container" id="skills">
+      <h2 class="section-title">Skills</h2>
+      <p class="section-subtitle">Main technologies and tools</p>
+
+      <div class="chips">
+        <span class="chip">JavaScript</span>
+        <span class="chip">TypeScript</span>
+        <span class="chip">React</span>
+        <span class="chip">Node.js</span>
+        <span class="chip">Express</span>
+        <span class="chip">PostgreSQL</span>
+        <span class="chip">MongoDB</span>
+        <span class="chip">HTML/CSS</span>
+        <span class="chip">Git</span>
+        <span class="chip">Docker</span>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section container" id="projects">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">Projects</h2>
+          <p class="section-subtitle">Projects loaded easily on JavaScript</p>
+        </div>
+
+        <div class="filters">
+          <button class="pill active" data-filter="all">All</button>
+          <button class="pill" data-filter="frontend">Frontend</button>
+          <button class="pill" data-filter="backend">Backend</button>
+          <button class="pill" data-filter="fullstack">Fullstack</button>
+        </div>
+      </div>
+
+      <div class="projects-grid" id="projectsGrid"></div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section container" id="contact">
+      <h2 class="section-title">Contact</h2>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3>Direct</h3>
+          <p><strong>Email:</strong> <a href="something@gmail.com">Whateveryouwant@gmail.com</a></p>
+          <p><strong>LinkedIn:</strong> <a href="#">linkedin.com/in/anything</a></p>
+          <p><strong>GitHub:</strong> <a href="#">github.com/anything else</a></p>
+        </div>
+
+        <form class="card form" id="contactForm">
+          <label>
+            Name
+            <input type="text" name="name" required placeholder="Your name" />
+          </label>
+
+          <label>
+            Email
+            <input type="email" name="email" required placeholder="you@email.com" />
+          </label>
+
+          <label>
+            Message
+            <textarea name="message" rows="5" required placeholder="Tell me about your project..."></textarea>
+          </label>
+
+          <button class="btn" type="submit">Send</button>
+          <p class="form-note" id="formNote" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <p>© <span id="year"></span> John Doe. Built with HTML/CSS/JS.</p>
+    <a class="to-top" href="#top" id="toTop" aria-label="Back to top">↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
